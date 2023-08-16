@@ -4,3 +4,11 @@
 <br/>Welcome to the official documentation for the Apartment Management System project! This wiki is designed to provide you with comprehensive information about the system's functionalities, features, and how to effectively use and contribute to the project.<br/>
 # About The Project<br/>
 The Apartment Management System is a modern software solution designed to improve apartment living experiences. This system aims to simplify communication between tenants and property managers, make maintenance requests efficient, enable online rent payments, facilitate amenity bookings, provide easy document access, and enhance community engagement.<br/>
+
+### Key features <br/>
+* Communication Hub: Seamlessly connect tenants and property managers for smoother issue resolution.<br/>
+* Maintenance Made Easy: Submit and track maintenance requests effortlessly for quicker problem-solving.<br/>
+* Convenient Rent Payment: Pay rent online securely, reducing paperwork and hassle.<br/>
+* Amenity Booking: Reserve shared amenities hassle-free, ensuring fair use.<br/>
+* Document Repository: Access important documents anytime, promoting transparency.<br/>
+* Community Engagement: Stay connected with neighbors through announcements and events.<br/>

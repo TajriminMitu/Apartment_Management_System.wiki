@@ -7,7 +7,7 @@ The Apartment Management System is a modern software solution designed to improv
 
 ### Key features <br/>
 * <strong>Communication Hub:</strong> Seamlessly connect tenants and property managers for smoother issue resolution.<br/>
-* Maintenance Made Easy: Submit and track maintenance requests effortlessly for quicker problem-solving.<br/>
+* <bold>Maintenance Made Easy:</bold> Submit and track maintenance requests effortlessly for quicker problem-solving.<br/>
 * Convenient Rent Payment: Pay rent online securely, reducing paperwork and hassle.<br/>
 * Amenity Booking: Reserve shared amenities hassle-free, ensuring fair use.<br/>
 * Document Repository: Access important documents anytime, promoting transparency.<br/>

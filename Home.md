@@ -1,2 +1,2 @@
-## Welcome to our project
-### Apartment Management System
+### Welcome to our project
+# Apartment Management System

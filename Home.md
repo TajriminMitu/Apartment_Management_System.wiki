@@ -19,4 +19,4 @@ We welcome contributions from developers, designers, testers, and anyone interes
 # Need Help?<br/>
 If you have questions, encounter issues, or need assistance with any aspect of the Apartment Management System, don't hesitate to explore our FAQ section or reach out to our Support Team. We're dedicated to ensuring a smooth and productive experience for all users.<br/>
 
-#### Thank you for being a part of the Apartment Management System project. Together, we're enhancing apartment living and fostering vibrant communities!<br/>
+##### Thank you for being a part of the Apartment Management System project. Together, we're enhancing apartment living and fostering vibrant communities!<br/>

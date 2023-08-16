@@ -12,3 +12,11 @@ The Apartment Management System is a modern software solution designed to improv
 * <strong>Amenity Booking:</strong> Reserve shared amenities hassle-free, ensuring fair use.<br/>
 * <strong>Document Repository:</strong> Access important documents anytime, promoting transparency.<br/>
 * <strong>Community Engagement:</strong> Stay connected with neighbors through announcements and events.<br/>
+
+# Contributing to the Project<br/>
+We welcome contributions from developers, designers, testers, and anyone interested in improving apartment management experiences. If you're interested in contributing code, suggesting enhancements, or reporting issues, please refer to the Contributing Guidelines in this wiki.<br/>
+
+#Need Help?<br/>
+If you have questions, encounter issues, or need assistance with any aspect of the Apartment Management System, don't hesitate to explore our FAQ section or reach out to our Support Team. We're dedicated to ensuring a smooth and productive experience for all users.<br/>
+
+# Thank you for being a part of the Apartment Management System project. Together, we're enhancing apartment living and fostering vibrant communities!<br/>

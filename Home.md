@@ -1,5 +1,5 @@
 ### Welcome to our project
 # Apartment Management System
 ![istockphoto-1165384568-612x612](https://github.com/TajriminMitu/SRS/assets/140613224/83e3f0d8-215c-4d5b-8d04-2cf1d9b01d2e)
-###Welcome to the official documentation for the Apartment Management System project! This wiki is designed to provide you with comprehensive information about the system's functionalities, features, and how to effectively use and contribute to the project.
+<br/>Welcome to the official documentation for the Apartment Management System project! This wiki is designed to provide you with comprehensive information about the system's functionalities, features, and how to effectively use and contribute to the project.
 

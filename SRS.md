@@ -1,36 +1,30 @@
-# Contents
-## 1 Creately 2 
-1.1 Introduction:
-1.2 Creately features:
-1.3 Pros
-1.4 Cons
-1.5 Likelihood to Recommend
-2 Cacoo 4
-2.1 Introduction:
-2.2 Cacoo Features 
-2.3 Pros
-2.4 Cons
-2.5 Likelihood to Recommend
-3 LucidChart:
-3.1 Introduction
-3.2 Pros:
-3.3 Cons:
-4 Gliffy: 
-4.1 Introduction 
-4.2 Pros: 
-4.3 Cons: 
-4.4 Conclusion: 
-5 StarUML Diagram Tool
-5.1 Introduction 
-5.2 Pros 
-5.3 Cons 
-6 Enterprise Architect 
-Chapter 0: Contents 1
-6.1 Pros 
-6.2 Cons . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1
-6.3 Likelyhood to Recommend . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12
-7 Visual Paradigm 14
-7.1 Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14
-7.2 Why do I prefer it . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14
-7.3 Props . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
-7.4 Cons . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+# Introduction 
+### Purpose 
+The purpose of this Software Requirement Specification (SRS) is:
+• To gain agreement with stakeholders and Project Implementation Team.
+• To describe what the development of The Smart Apartment Automation Sys-
+tem will look like from an IT perspective. This document will also describe
+how the system will work and how each functionality will behave.
+• To provide IT specialist the information needed to develop the Smart Apart-
+ment Automation System for system designing and developing the applica-
+tion.
+
+1.2 Intended Audience 
+1.3 Intended Use 
+1.4 Product Scope 
+1.5 Risk Definition 
+2 Overall Description 
+2.1 User Classes and Characteristics 
+2.1.1 Residents 
+2.1.2 Characteristics 
+2.1.3 Property Managers 
+2.1.4 Characteristics 
+2.1.5 Apartment Owners 
+2.1.6 Characteristics 
+2.2 User Needs 
+2.3 Operating Environment 
+2.4 Constraints 
+2.5 Assumptions 
+3 Requirements 18
+3.1 Functional Requirements 
+3.2 Non-Functional Requirements 

@@ -95,8 +95,16 @@ Property managers oversee the apartment complex’s operations and provide servi
 
 &emsp; • Ensure the amenities facility that is managing Wi-Fi access, laundry access, technical issue reporting, and potentially grocery services for the residents. <br/>
 &emsp; • Perform administrative tasks such as unit management, pricing updates, and lease renewals. </br>
-2.1.4 Characteristics 
-2.1.5 Apartment Owners 
+
+## Apartment Owners
+Apartment Owners are individuals who own units within the complex. They use the system for ownership-related tasks.
+
+<strong>Characteristics</strong><br/>
+
+&emsp; • View ownership details, including property unit information and financial records. <br/>
+&emsp; • Access reports on property performance, rental income, and expenses. <br/>
+&emsp; • Review maintenance requests and their status for units owned.<br/>
+&emsp; • Receive communication from property management regarding property matters. By defining these user classes and their respective roles, the Smart Apartment Automation System creates a holistic approach to serving residents, property managers, and apartment owners, enhancing communication, management, and overall user satisfaction. <br/>
 2.1.6 Characteristics 
 2.2 User Needs 
 2.3 Operating Environment 

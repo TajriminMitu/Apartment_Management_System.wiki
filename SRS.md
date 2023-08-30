@@ -1,6 +1,6 @@
 # Introduction 
 ### Purpose 
-The purpose of this Software Requirement Specification (SRS) is:<br/><br/>
+The purpose of this Software Requirement Specification (SRS) is: <br/> <br/>
    &emsp; •To gain agreement with stakeholders and Project Implementation Team.<br/>
    &emsp; • To describe what the development of The Smart Apartment Automation Sys-
 tem will look like from an IT perspective. This document will also describe

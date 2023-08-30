@@ -75,8 +75,17 @@ Residents are the occupants of the apartment units within the complex. They enga
 &emsp; • Communicate with property managers, addressing inquiries and concerns. <br/>
 &emsp; • View a community calendar displaying events and maintenance schedules. <br/>
 
-2.1.2 Characteristics 
-2.1.3 Property Managers 
+## Property Managers <br/>
+Property managers oversee the apartment complex’s operations and provide services to residents.</br>
+<strong>Characteristics</strong>
+&emsp; • Manage resident information, including the resident’s necessary information and contact details.</br>
+&emsp; • Prioritize and assign maintenance requests submitted by residents.</br>
+&emsp; • Handle rent collection, tracking payments, generating invoices, and financial records.</br>
+&emsp; • Send announcements, event invitations, and notifications to residents.</br>
+&emsp; • Maintain common areas, ensuring maintenance and cleanliness.</br>
+&emsp; • Manage user authentication, role-based access, and data security.</br>
+&emsp; • Ensure the amenities facility that is managing Wi-Fi access, laundry access, technical issue reporting, and potentially grocery services for the residents.</br>
+&emsp; • Perform administrative tasks such as unit management, pricing updates, and lease renewals. </br>
 2.1.4 Characteristics 
 2.1.5 Apartment Owners 
 2.1.6 Characteristics 

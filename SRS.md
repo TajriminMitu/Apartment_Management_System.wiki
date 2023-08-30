@@ -16,7 +16,7 @@ The purpose of this Software Requirement Specification (SRS) is: <br/> <br/>
 
 &emsp; • <strong>Apartment Committee:</strong> Committee members responsible for administrative tasks, such as generating reports, managing resident accounts, and handling billing, will interact with the system based on the functionalities defined in the SRS.<br/>
 
-1.3 Intended Use 
+# Intended Use <br/> <br/>
 1.4 Product Scope 
 1.5 Risk Definition 
 2 Overall Description 

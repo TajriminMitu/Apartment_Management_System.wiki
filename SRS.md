@@ -17,6 +17,20 @@ The purpose of this Software Requirement Specification (SRS) is: <br/> <br/>
 &emsp; • <strong>Apartment Committee:</strong> Committee members responsible for administrative tasks, such as generating reports, managing resident accounts, and handling billing, will interact with the system based on the functionalities defined in the SRS.<br/>
 
 ## Intended Use <br/> <br/>
+
+&emsp; • <strong>Resident Management:</strong> The system will allow property managers to manage resident information, execute requested services, and resident communications.<br/>
+&emsp; • <strong>Maintenance Requests: Residents will be able to submit maintenance requests through the system, which will then be managed and tracked by property managers.<br/>
+
+&emsp; • <strong>Rent Collection:</strong> The system will facilitate online rent payments, automatic reminders for rent due dates, and generate rent-related reports.<br/>
+
+&emsp; • <strong>Amenities Facility:</strong> The system includes a comprehensive Amenities Facility. Residents can utilize this facility to access some useful services, such as Wi-Fi access, laundry access, technical issue reporting, and potentially grocery services. This facility enhances the resident experience by providing convenient and well-managed amenities within the apartment complex.<br/>
+
+&emsp; • <strong>Announcements and Notifications:</strong> Property managers can use the system to send announcements and notifications to residents about events, maintenance schedules, and other important updates.<br/>
+
+&emsp; • <strong>User Authentication and Security:</strong> The system will ensure secure user authentication and role-based access to protect sensitive data and maintain privacy.<br/>
+
+&emsp; • <strong>Integration with Payment Gateways:</strong> The system may integrate with payment gateways to facilitate secure online transactions for rent payments and other financial transactions. <br/>
+
 1.4 Product Scope 
 1.5 Risk Definition 
 2 Overall Description 

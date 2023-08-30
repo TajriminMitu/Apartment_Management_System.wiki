@@ -63,7 +63,7 @@ Risk management describes strategies and methods used to identify and avoid risk
 
 ## User Classes and Characteristics
 The Apartment Management System serves three primary user classes, each with specific responsibilities and access privileges: Residents, Property Managers, and Apartment Owners.<br/>
-## Residents 
+### Residents 
 Residents are the occupants of the apartment units within the complex. They engage with the system to access services and manage their residential experience.
 <strong>Characteristics</strong> <br/>
 
@@ -76,7 +76,7 @@ Residents are the occupants of the apartment units within the complex. They enga
 &emsp; • Communicate with property managers, addressing inquiries and concerns. <br/>
 &emsp; • View a community calendar displaying events and maintenance schedules. <br/>
 
-## Property Managers <br/>
+### Property Managers <br/>
 Property managers oversee the apartment complex’s operations and provide services to residents. <br/>
 
 <strong>Characteristics</strong> <br/>
@@ -96,7 +96,7 @@ Property managers oversee the apartment complex’s operations and provide servi
 &emsp; • Ensure the amenities facility that is managing Wi-Fi access, laundry access, technical issue reporting, and potentially grocery services for the residents. <br/>
 &emsp; • Perform administrative tasks such as unit management, pricing updates, and lease renewals. </br>
 
-## Apartment Owners
+### Apartment Owners
 Apartment Owners are individuals who own units within the complex. They use the system for ownership-related tasks.
 
 <strong>Characteristics</strong><br/>

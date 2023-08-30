@@ -104,8 +104,7 @@ Apartment Owners are individuals who own units within the complex. They use the 
 &emsp; • View ownership details, including property unit information and financial records. <br/>
 &emsp; • Access reports on property performance, rental income, and expenses. <br/>
 &emsp; • Review maintenance requests and their status for units owned.<br/>
-&emsp; • Receive communication from property management regarding property matters. By defining these user classes and their respective roles, the Smart Apartment Automation System creates a holistic approach to serving residents, property managers, and apartment owners, enhancing communication, management, and overall user satisfaction. <br/>
-2.1.6 Characteristics 
+&emsp; • Receive communication from property management regarding property matters. By defining these user classes and their respective roles, the Smart &emsp; Apartment Automation System creates a holistic approach to serving residents, property managers, and apartment owners, enhancing communication, &emsp; management, and overall user satisfaction. <br/>
 2.2 User Needs 
 2.3 Operating Environment 
 2.4 Constraints 

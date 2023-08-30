@@ -55,6 +55,7 @@ Risk management describes strategies and methods used to identify and avoid risk
 &emsp; • Unforeseen software bugs, system errors, or compatibility issues that may disrupt the functionality of the Apartment Management System and hinder user experience.</br>
 
 &emsp; • Reliance on consistent and reliable internet connectivity for users to access and utilize. </br>
+
 &emsp; • Reliance on consistent and reliable internet connectivity for users to access and utilize the system, with potential disruptions impacting user engagement and satisfaction.</br>
 2 Overall Description 
 2.1 User Classes and Characteristics 

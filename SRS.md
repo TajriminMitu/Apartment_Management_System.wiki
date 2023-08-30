@@ -43,7 +43,20 @@ life.<br/><br/>
 &emsp; • <strong>Amenity Booking:</strong> Reservation system for shared amenities to ensure fair and organized usage.<br/>
 &emsp; • <strong>Document Access:</strong> Secure repository for essential documents, promoting easy accessibility.<br/>
 &emsp; • <strong>Community Engagement:</strong> Tools for community announcements, event planning, and discussions. <br/>
-1.5 Risk Definition 
+
+## Risk Definition 
+Risk management describes strategies and methods used to identify and avoid risks throughout the life cycle of the project. All kinds of risks are identified. here, most common risk factors that has been the main cause of a project failure are mentioned below:<br>
+&emsp; • The AMS may not be completed on time or within budget.</br>
+
+&emsp; • The AMS may not meet the needs of the intended users.</br>
+
+&emsp; • The AMS may be vulnerable to security breaches. Unauthorized access or leakage of user data, including personal and financial information can lead to privacy breaches and legal repercussions.</br/
+
+&emsp; • Unforeseen software bugs, system errors, or compatibility issues that may disrupt the functionality of the Apartment Management System and hinder user experience.</br>
+
+&emsp; • Reliance on consistent and reliable internet connectivity
+for users to access and utilize. </br>
+&emsp; • Reliance on consistent and reliable internet connectivity for users to access and utilize the system, with potential disruptions impacting user engagement and satisfaction.</br>
 2 Overall Description 
 2.1 User Classes and Characteristics 
 2.1.1 Residents 

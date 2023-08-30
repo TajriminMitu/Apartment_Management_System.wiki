@@ -19,7 +19,7 @@ The purpose of this Software Requirement Specification (SRS) is: <br/> <br/>
 ## Intended Use <br/> <br/>
 
 &emsp; • <strong>Resident Management:</strong> The system will allow property managers to manage resident information, execute requested services, and resident communications.<br/>
-&emsp; • <strong>Maintenance Requests: Residents will be able to submit maintenance requests through the system, which will then be managed and tracked by property managers.<br/>
+&emsp; • <strong>Maintenance Requests:</strong> Residents will be able to submit maintenance requests through the system, which will then be managed and tracked by property managers.<br/>
 
 &emsp; • <strong>Rent Collection:</strong> The system will facilitate online rent payments, automatic reminders for rent due dates, and generate rent-related reports.<br/>
 

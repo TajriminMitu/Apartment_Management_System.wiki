@@ -5,7 +5,7 @@ The purpose of this Software Requirement Specification (SRS) is:<br/>
    &emsp; • To describe what the development of The Smart Apartment Automation Sys-
 tem will look like from an IT perspective. This document will also describe
 how the system will work and how each functionality will behave.<br/>
-    &emsp; • To provide IT specialist the information needed to develop the Smart Apart-
+   &emsp; • To provide IT specialist the information needed to develop the Smart Apart-
 ment Automation System for system designing and developing the applica-
 tion.<br/>
 

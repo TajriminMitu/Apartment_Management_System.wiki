@@ -7,10 +7,14 @@ The purpose of this Software Requirement Specification (SRS) is: <br/> <br/>
 
 ### Intended Audience <br/>
 &emsp; • <strong>Developers:</strong> The development team responsible for building and maintaining the Smart Apartment Automation System will use the Software Requirements Specification (SRS) to understand the system’s features, functionalities, and technical requirements. They will implement the system based on the specifications provided. <br/>
-&emsp; • Testers: Quality assurance testers will use the SRS to create test plans, testcases, and scenarios to ensure that the system functions correctly and meets the defined requirements. <br/>
-&emsp; • Project Managers: Project managers will refer to the SRS to oversee the development process, allocate resources, set timelines, and ensure that the project aligns with the specified functionalities and goals.<br/>
-&emsp; • Property Managers: Property managers responsible for managing the apartment complex will use the system to maintain day-to-day operations, such as resident management, maintenance requests, and rent collection.<br/>
-&emsp; • Apartment Committee: Committee members responsible for administrative tasks, such as generating reports, managing resident accounts, and handling billing, will interact with the system based on the functionalities defined in the SRS.<br/>
+
+&emsp; • <strong>Testers:</strong> Quality assurance testers will use the SRS to create test plans, testcases, and scenarios to ensure that the system functions correctly and meets the defined requirements. <br/>
+
+&emsp; • <strong>Project Managers:</strong> Project managers will refer to the SRS to oversee the development process, allocate resources, set timelines, and ensure that the project aligns with the specified functionalities and goals.<br/>
+
+&emsp; • <strong>Property Managers:</strong> Property managers responsible for managing the apartment complex will use the system to maintain day-to-day operations, such as resident management, maintenance requests, and rent collection.<br/>
+
+&emsp; • <strong>Apartment Committee:</strong> Committee members responsible for administrative tasks, such as generating reports, managing resident accounts, and handling billing, will interact with the system based on the functionalities defined in the SRS.<br/>
 
 1.3 Intended Use 
 1.4 Product Scope 

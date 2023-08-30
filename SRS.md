@@ -46,6 +46,7 @@ life.<br/><br/>
 
 ## Risk Definition 
 Risk management describes strategies and methods used to identify and avoid risks throughout the life cycle of the project. All kinds of risks are identified. here, most common risk factors that has been the main cause of a project failure are mentioned below:<br>
+
 &emsp; • The AMS may not be completed on time or within budget.</br>
 
 &emsp; • The AMS may not meet the needs of the intended users.</br>
@@ -76,15 +77,23 @@ Residents are the occupants of the apartment units within the complex. They enga
 &emsp; • View a community calendar displaying events and maintenance schedules. <br/>
 
 ## Property Managers <br/>
-Property managers oversee the apartment complex’s operations and provide services to residents.</br>
-<strong>Characteristics</strong>
-&emsp; • Manage resident information, including the resident’s necessary information and contact details.</br>
-&emsp; • Prioritize and assign maintenance requests submitted by residents.</br>
-&emsp; • Handle rent collection, tracking payments, generating invoices, and financial records.</br>
-&emsp; • Send announcements, event invitations, and notifications to residents.</br>
-&emsp; • Maintain common areas, ensuring maintenance and cleanliness.</br>
-&emsp; • Manage user authentication, role-based access, and data security.</br>
-&emsp; • Ensure the amenities facility that is managing Wi-Fi access, laundry access, technical issue reporting, and potentially grocery services for the residents.</br>
+Property managers oversee the apartment complex’s operations and provide services to residents. <br/>
+
+<strong>Characteristics</strong> <br/>
+
+&emsp; • Manage resident information, including the resident’s necessary information and contact details. <br/>
+
+&emsp; • Prioritize and assign maintenance requests submitted by residents. <br/>
+
+&emsp; • Handle rent collection, tracking payments, generating invoices, and financial records.<br/>
+
+&emsp; • Send announcements, event invitations, and notifications to residents. <br/>
+
+&emsp; • Maintain common areas, ensuring maintenance and cleanliness. <br/>
+
+&emsp; • Manage user authentication, role-based access, and data security.<br/>
+
+&emsp; • Ensure the amenities facility that is managing Wi-Fi access, laundry access, technical issue reporting, and potentially grocery services for the residents. <br/>
 &emsp; • Perform administrative tasks such as unit management, pricing updates, and lease renewals. </br>
 2.1.4 Characteristics 
 2.1.5 Apartment Owners 

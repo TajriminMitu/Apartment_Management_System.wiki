@@ -54,12 +54,27 @@ Risk management describes strategies and methods used to identify and avoid risk
 
 &emsp; • Unforeseen software bugs, system errors, or compatibility issues that may disrupt the functionality of the Apartment Management System and hinder user experience.</br>
 
-&emsp; • Reliance on consistent and reliable internet connectivity for users to access and utilize. </br>
+&emsp; • Reliance on consistent and reliable internet connectivity for users to access and utilize. <br/>
 
-&emsp; • Reliance on consistent and reliable internet connectivity for users to access and utilize the system, with potential disruptions impacting user engagement and satisfaction.</br>
-2 Overall Description 
-2.1 User Classes and Characteristics 
-2.1.1 Residents 
+&emsp; • Reliance on consistent and reliable internet connectivity for users to access and utilize the system, with potential disruptions impacting user engagement and satisfaction.<br/> <br/>
+
+# Overall Description 
+
+## User Classes and Characteristics
+The Apartment Management System serves three primary user classes, each with specific responsibilities and access privileges: Residents, Property Managers, and Apartment Owners.<br/>
+## Residents 
+Residents are the occupants of the apartment units within the complex. They engage with the system to access services and manage their residential experience.
+<strong>Characteristics</strong> <br/>
+
+&emsp; • Retrieve apartment-related information, including unit availability, features, and rental terms.<br/>
+&emsp; • Apply for apartment residency by submitting an online form provided by apartment manager.<br/>
+&emsp; • Utilize amenities facility such as Wi-Fi access, laundry access, technical issue reporting, and potentially grocery services.<br>
+&emsp; • Submit maintenance requests for apartment or common area issues to the apartment manager.<br/>
+&emsp; • Utilize secure payment gateways for online rent payments. <br/>
+&emsp; • Access announcements, notifications, and updates from property management.<br/>
+&emsp; • Communicate with property managers, addressing inquiries and concerns. <br/>
+&emsp; • View a community calendar displaying events and maintenance schedules. <br/>
+
 2.1.2 Characteristics 
 2.1.3 Property Managers 
 2.1.4 Characteristics 

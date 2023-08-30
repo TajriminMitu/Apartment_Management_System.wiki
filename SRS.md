@@ -5,7 +5,7 @@ The purpose of this Software Requirement Specification (SRS) is: <br/> <br/>
 &emsp; • To describe what the development of The Smart Apartment Automation System will look like from an IT perspective. This document will also describe how the system will work and how each functionality will behave.<br/>
 &emsp; • To provide IT specialist the information needed to develop the Smart Apartment Automation System for system designing and developing the application.<br/>
 
-## Intended Audience <br/>
+## Intended Audience
 &emsp; • <strong>Developers:</strong> The development team responsible for building and maintaining the Smart Apartment Automation System will use the Software Requirements Specification (SRS) to understand the system’s features, functionalities, and technical requirements. They will implement the system based on the specifications provided. <br/>
 
 &emsp; • <strong>Testers:</strong> Quality assurance testers will use the SRS to create test plans, testcases, and scenarios to ensure that the system functions correctly and meets the defined requirements. <br/>
@@ -16,7 +16,7 @@ The purpose of this Software Requirement Specification (SRS) is: <br/> <br/>
 
 &emsp; • <strong>Apartment Committee:</strong> Committee members responsible for administrative tasks, such as generating reports, managing resident accounts, and handling billing, will interact with the system based on the functionalities defined in the SRS.<br/>
 
-## Intended Use <br/> <br/>
+## Intended Use
 
 &emsp; • <strong>Resident Management:</strong> The system will allow property managers to manage resident information, execute requested services, and resident communications.<br/>
 &emsp; • <strong>Maintenance Requests:</strong> Residents will be able to submit maintenance requests through the system, which will then be managed and tracked by property managers.<br/>

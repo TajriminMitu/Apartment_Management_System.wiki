@@ -31,7 +31,18 @@ The purpose of this Software Requirement Specification (SRS) is: <br/> <br/>
 
 &emsp; • <strong>Integration with Payment Gateways:</strong> The system may integrate with payment gateways to facilitate secure online transactions for rent payments and other financial transactions. <br/>
 
-1.4 Product Scope 
+## Product Scope 
+The Smart Apartment Automation System is an innovative software solution
+focused on providing comprehensive automation and control for modern residen-
+tial apartments.This system aims to integrate smart technologies to apartment
+living, ultimately enhancing convenience,energy efficiency and overall quality of
+life.<br/><br/>
+&emsp; • <strong>Communication Platform:</strong> A centralized channel for effective communication between residents and property managers. <br/>
+&emsp; • <strong>Maintenance Management:</strong> Streamlined process for submitting, tracking, and resolving maintenance requests. <br/>
+&emsp; • <strong>Online Rent Payment:</strong> Secure and convenient online payment options for residents.<br/>
+&emsp; • <strong>Amenity Booking:</strong> Reservation system for shared amenities to ensure fair and organized usage.<br/>
+&emsp; • <strong>Document Access:</strong> Secure repository for essential documents, promoting easy accessibility.<br/>
+&emsp; • <strong>Community Engagement:</strong> Tools for community announcements, event planning, and discussions. <br/>
 1.5 Risk Definition 
 2 Overall Description 
 2.1 User Classes and Characteristics 
